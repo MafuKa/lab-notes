@@ -5,3 +5,4 @@ Notas y prácticas
 -'redes/': conceptos y practicas de redes
 -'aws/': labs y notas de AWS
 -'seguridad/': prácticas de seguridad en entornos autorizados
+'-git/': Comentar avances sobre comandos git.
